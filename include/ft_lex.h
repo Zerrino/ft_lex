@@ -6,7 +6,7 @@
 /*   By: alexafer <alexafer@student.42belgium.be    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/08 09:06:34 by alexafer          #+#    #+#             */
-/*   Updated: 2026/01/08 10:36:53 by alexafer         ###   ########.fr       */
+/*   Updated: 2026/01/10 09:15:07 by alexafer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define FT_LEX_H
 
 # include "../libft/libft.h"
+# include "get_next_line.h"
 # include <stdlib.h>
 # include <stdio.h>
 # include <string.h>
@@ -41,10 +42,26 @@ typedef unsigned int	uint32_t;
 # define GET_F_OP(op) (op & (1 << 3))
 # define GET_I_OP(op) (op & (1 << 4))
 
+typedef struct s_sub_str
+{
+	char	*name;
+	char	*substitue;
+}	t_sub_str;
+
+typedef struct s_def
+{
+	t_list	*sub_str;
+}	t_def;
+
 typedef struct s_lex
 {
+	t_def	*definitions;
 	t_list	*files;
+	int		line;
+	int		mode;
 	uint8_t	options;
 }	t_lex;
+
+void	parse_definitions(t_lex *lex, char *line);
 
 #endif

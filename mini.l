@@ -1,4 +1,3 @@
-/* mini.l : lex très simple */
 %{
 #include <stdio.h>
 %}
