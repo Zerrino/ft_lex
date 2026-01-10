@@ -6,7 +6,7 @@
 /*   By: alexafer <alexafer@student.42belgium.be    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/08 09:06:34 by alexafer          #+#    #+#             */
-/*   Updated: 2026/01/10 09:15:07 by alexafer         ###   ########.fr       */
+/*   Updated: 2026/01/10 09:22:03 by alexafer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,8 +55,8 @@ typedef struct s_def
 
 typedef struct s_lex
 {
-	t_def	*definitions;
 	t_list	*files;
+	t_def	definitions;
 	int		line;
 	int		mode;
 	uint8_t	options;

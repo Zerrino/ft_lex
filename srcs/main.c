@@ -6,7 +6,7 @@
 /*   By: alexafer <alexafer@student.42belgium.be    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/08 09:06:22 by alexafer          #+#    #+#             */
-/*   Updated: 2026/01/10 09:13:33 by alexafer         ###   ########.fr       */
+/*   Updated: 2026/01/10 09:57:04 by alexafer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,11 +16,9 @@ void	parse_lex(t_lex *lex, char *line)
 {
 	if (!line)
 		return ;
-	printf("line : %s", line);
 	switch (lex->mode)
 	{
 		case 0:
-			printf("Mode : Definitions\n");
 			parse_definitions(lex, line);
 			break;
 		case 1:

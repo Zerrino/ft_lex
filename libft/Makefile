@@ -6,7 +6,7 @@
 #    By: alexafer <alexafer@student.42belgium.be    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2023/11/23 16:07:48 by alexafer          #+#    #+#              #
-#    Updated: 2026/01/08 10:38:34 by alexafer         ###   ########.fr        #
+#    Updated: 2026/01/10 09:48:22 by alexafer         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -27,7 +27,7 @@ BONUS_OBJ = $(addprefix $(SRC_DIR)/, $(BONUS:.c=.o))
 
 all: $(NAME)
 
-$(NAME): $(OBJS)
+$(NAME): $(OBJS) $(BONUS_OBJ)
 	ar -rcs $@ $^
 
 bonus: $(BONUS_OBJ)
